@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Debounced Autocomplete (TS)</title>
+  </head>
+  <body>
+    <div class="page">
+      <div class="card">
+        <header class="header">
+          <div>
+            <h1>Product search</h1>
+          </div>
+          
+        </header>
+
+        <div class="search">
+          <label class="label" for="q">Search</label>
+          <div class="inputWrap">
+            <input id="q" class="input" placeholder="Try: pro, cam, air, key..." autocomplete="off" />
+            <div class="kbd">⌘K</div>
+          </div>
+
+          <div class="meta">
+            <span id="status" class="status">Idle</span>
+            <span id="count" class="count">0 results</span>
+          </div>
+        </div>
+
+        <div class="results">
+          <ul id="list" class="list" role="listbox" aria-label="Search suggestions"></ul>
+        </div>
+
+        <footer class="footer">
+          <span><b>Enter</b> to select</span>
+          <span><b>↑/↓</b> to navigate</span>
+          <span><b>Esc</b> to clear</span>
+        </footer>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
